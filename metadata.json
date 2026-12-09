@@ -1,0 +1,6 @@
+{
+  "name": "Emirates PTFS",
+  "description": "Emirates PTFS — Fly Better. Official virtual airline experience for Pilot Training Flight Simulator featuring bookings, destinations, inflight experience, Skywards loyalty, careers, and community Discord.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
